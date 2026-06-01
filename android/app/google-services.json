@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "44475874701",
+    "project_id": "clean-arch-practise-2026",
+    "storage_bucket": "clean-arch-practise-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44475874701:android:1506ca3c44ac12575e11c4",
+        "android_client_info": {
+          "package_name": "com.example.clean_architecture_practise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_PMI_WvXstvgMhMsxbcLsUEUgglSFXx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+ 
+}
